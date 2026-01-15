@@ -1,0 +1,29 @@
+.testcontain {
+    width: 80%;
+    margin: auto;
+    padding: 20px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 12px #aaa;
+}
+.testnav {
+    width: 100%;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 12px #aaa;
+    background-color: beige;
+}
+.testnav ul {
+    list-style-type: none;
+    padding: 0;
+    text-align: center;
+    display: flex;
+    justify-content: space-around;
+}
+.testnav ul li {
+    display: inline;
+    /* margin-right: 50px;
+    margin-left: 50px; */
+}
+.testnav ul li a{
+    text-decoration: none;
+    color: black;
+}
